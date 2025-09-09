@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=VPN & Hotspot Control
+Comment=Orange Pi VPN and WiFi Hotspot Management
+Exec=/usr/local/bin/vpn-hotspot-control
+Icon=/usr/share/icons/vpn-hotspot-control.png
+Terminal=false
+Categories=Network;System;Settings;
+StartupNotify=true
+MimeType=

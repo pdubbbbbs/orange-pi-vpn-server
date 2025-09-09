@@ -1,0 +1,73 @@
+# Orange Pi VPN Project - Git Ignore
+
+# Build artifacts
+build/
+*.img
+*.iso
+*.gz
+*.xz
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# SSH keys and certificates (security)
+*.key
+*.pem
+*.p12
+*.crt
+id_rsa*
+id_ed25519*
+
+# Configuration with secrets
+*secret*
+*password*
+*token*
+
+# System files
+.fuse_hidden*
+.Trash-*
+.nfs*
+
+# Loop devices and mounts
+/dev/
+/sys/
+/proc/
+/tmp/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.rar
+*.7z
