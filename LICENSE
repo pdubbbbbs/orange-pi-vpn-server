@@ -1,0 +1,48 @@
+MIT License
+
+Copyright (c) 2025 Orange Pi VPN Server Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Third-Party Components
+
+This project includes and configures the following open-source components:
+
+- **WireGuard** - Modern VPN protocol (GPLv2 License)
+- **Unbound** - DNS resolver (BSD License)
+- **Cloudflared** - DNS-over-HTTPS proxy (Apache License 2.0)
+- **DNSCrypt-Proxy** - DNS encryption proxy (ISC License)
+- **hostapd** - WiFi access point daemon (BSD License)
+- **dnsmasq** - DHCP and DNS forwarder (GPLv2 License)
+- **fail2ban** - Intrusion prevention (GPLv2 License)
+
+Please refer to each component's individual license for specific terms and conditions.
+
+## Security Notice
+
+This software creates network services and modifies system configurations. Use responsibly and ensure you comply with all applicable laws and regulations in your jurisdiction. The authors are not responsible for any misuse of this software.
+
+Always:
+- Change default passwords immediately
+- Keep systems updated with security patches
+- Monitor logs for suspicious activity
+- Follow security best practices
+- Test thoroughly in non-production environments first
